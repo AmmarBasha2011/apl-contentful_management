@@ -1,20 +1,20 @@
 {
-  "name": "contentful_management",
-  "package": "contentful_management",
-  "version": "1.0.0",
-  "title": "مكتبة contentful_management — مكتبة contentful_management للغة APL للغة APL",
-  "description": "مكتبة contentful_management للغة APL. كلمات عربية للغة APL تلف حزمة contentful_management.",
-  "entry": "contentful_management_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "contentful_management"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "contentful_management"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-contentful_management"
+ "name": "contentful_management",
+ "package": "contentful_management",
+ "version": "1.0.0",
+ "title": "مكتبة contentful_management للغة APL",
+ "description": "مكتبة contentful_management للغة APL. كلمات عربية للغة APL تلف حزمة contentful_management.",
+ "entry": "contentful_management_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "contentful_management"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "contentful_management"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-contentful_management"
 }
