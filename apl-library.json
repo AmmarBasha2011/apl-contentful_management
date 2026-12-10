@@ -3,7 +3,7 @@
  "package": "contentful_management",
  "version": "1.0.0",
  "title": "مكتبة contentful_management للغة APL",
- "description": "مكتبة contentful_management للغة APL. كلمات عربية للغة APL تلف حزمة contentful_management.",
+ "description": "إدارة محتوى Contentful بأسماء عربية: مفاتيح الواجهة وإنشاؤها.",
  "entry": "contentful_management_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
